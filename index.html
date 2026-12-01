@@ -164,20 +164,16 @@
       <li data-reveal>
         <div class="xp">
           <div class="xp-head">
-            <p class="xp-date"><svg class="ico"><use href="#i-calendar"/></svg>Feb 2022 &ndash; Mar 2023</p>
-            <h3>Consult-III-Plus &mdash; After Sale Vehicle Diagnostic</h3>
-            <p class="xp-meta"><i>Role:</i> Assistant System Engineer</p>
+            <p class="xp-date"><svg class="ico"><use href="#i-calendar"/></svg>Mar 2022 &ndash; Feb 2023</p>
+            <h3>ECU Reprogramming Tool</h3>
+            <p class="xp-meta"><i>Role:</i> C++ / C# Developer</p>
             <p class="xp-meta"><i>Company:</i> Tata Consultancy Services</p>
           </div>
           <div class="xp-body">
             <p class="xp-kr">Key Responsibilities</p>
             <ul>
-              <li>MW team core developer</li>
-              <li>Reprogramming / programming</li>
-              <li>Requirement gathering</li>
-              <li>Market issue analysis and root cause analysis</li>
-              <li>Vehicle fault analysis</li>
-              <li>Validation</li>
+              <li>Decoupled UI and middleware using asynchronous processing and thread-pool execution, improving tool performance by 40%</li>
+              <li>Designed a data-independent diagnostic communication approach, eliminating predefined ECU-specific communication data</li>
             </ul>
           </div>
         </div>
@@ -185,18 +181,35 @@
       <li data-reveal>
         <div class="xp">
           <div class="xp-head">
-            <p class="xp-date"><svg class="ico"><use href="#i-calendar"/></svg>Apr 2023 &ndash; Feb 2025</p>
-            <h3>Multi-Vehicle Reprogramming Tool</h3>
-            <p class="xp-meta"><i>Role:</i> System Engineer</p>
+            <p class="xp-date"><svg class="ico"><use href="#i-calendar"/></svg>Mar 2022 &ndash; Apr 2024</p>
+            <h3>Consult-III-Plus &mdash; After Sale Vehicle Diagnostic</h3>
+            <p class="xp-meta"><i>Role:</i> Core Middleware Engineer</p>
             <p class="xp-meta"><i>Company:</i> Tata Consultancy Services</p>
           </div>
           <div class="xp-body">
             <p class="xp-kr">Key Responsibilities</p>
             <ul>
-              <li>Tool owner and developer</li>
-              <li>Reprogramming requirement implementation and validation</li>
-              <li>Bench ECU testing, log analysis and validation</li>
-              <li>Working directly with the onsite coordinator to understand actual ECU behaviour and confirm specifications</li>
+              <li>Implemented DTC read/clear, data parameter (DID) read and routine control (0x31) flows through the MCD-3/ODX engine</li>
+              <li>Maintained a 1,200-file ATL-COM middleware stack integrating WPF, COM drivers, MCD-3 diagnostic engine and third-party D-PDU APIs</li>
+              <li>Implemented extensible diagnostic components using Strategy, Command, Template Method, Adapter and Facade patterns</li>
+            </ul>
+          </div>
+        </div>
+      </li>
+      <li data-reveal>
+        <div class="xp">
+          <div class="xp-head">
+            <p class="xp-date"><svg class="ico"><use href="#i-calendar"/></svg>Apr 2024 &ndash; Jan 2025</p>
+            <h3>EV Battery Regulation &amp; Data Collection Tool</h3>
+            <p class="xp-meta"><i>Role:</i> Technical Architect</p>
+            <p class="xp-meta"><i>Company:</i> Tata Consultancy Services</p>
+          </div>
+          <div class="xp-body">
+            <p class="xp-kr">Key Responsibilities</p>
+            <ul>
+              <li>Designed an onboard, configuration-driven EV data collection system aligned with European regulatory requirements</li>
+              <li>Architected a hardware-independent diagnostic interface supporting SAE J2534-compatible devices across European markets</li>
+              <li>Developed a plug-and-play vehicle data acquisition and cloud-upload workflow under the R2R regulatory framework, with no manual user interaction</li>
             </ul>
           </div>
         </div>
@@ -205,20 +218,32 @@
         <div class="xp">
           <div class="xp-head">
             <p class="xp-date"><svg class="ico"><use href="#i-calendar"/></svg>Mar 2025 &ndash; Present</p>
-            <h3>Multi-Vehicle Reprogramming Tool (Onsite)</h3>
-            <p class="xp-meta"><i>Role:</i> Onsite Technical Engineer</p>
+            <h3>Multi-Vehicle ECU Reprogramming Tool (Onsite, Kanagawa, Japan)</h3>
+            <p class="xp-meta"><i>Role:</i> Onsite Technical Engineer / Technical Owner</p>
             <p class="xp-meta"><i>Company:</i> Tata Consultancy Services</p>
           </div>
           <div class="xp-body">
             <p class="xp-kr">Key Responsibilities</p>
             <ul>
-              <li>Working directly with stakeholders and users to capture and analyse requirements</li>
-              <li>Supporting the team with critical technical architecture for the application and new requirements</li>
-              <li>Understanding of vehicle communication protocols such as CAN, UDS and DoIP</li>
-              <li>Understanding of vehicle communication interfaces such as SAE J2534 and D-PDU API</li>
-              <li>Understanding of ODX and OTX</li>
-              <li>Understanding of Diagnostic Trouble Codes (DTC)</li>
-              <li>Hands-on experience with vehicle and bench ECU testing, including communication log sniffing and analysis using CANoe and Wireshark</li>
+              <li>Designed a three-tier Win32 worker-thread architecture (API, ECU service, event dispatch) supporting ~80 concurrent ECU workers over a single vehicle bus</li>
+              <li>Implemented event-based async-to-sync coordination between COM callbacks and sequential UI workflows, including completion tracking, cancellation and communication-fault handling</li>
+              <li>Developed reference-counted worker lifecycle management to address the Win32 64-handle wait limit, with counting semaphores for CAN/DoIP execution limits</li>
+              <li>Resolved production concurrency defects including deadlocks, race conditions and lost wakeups</li>
+            </ul>
+          </div>
+        </div>
+      </li>
+      <li data-reveal>
+        <div class="xp">
+          <div class="xp-head">
+            <h3>ECU Simulation &amp; Validation Toolchain</h3>
+            <p class="xp-meta"><i>Company:</i> Tata Consultancy Services</p>
+          </div>
+          <div class="xp-body">
+            <p class="xp-kr">Key Responsibilities</p>
+            <ul>
+              <li>Configured and validated 50+ simulated ECUs and benchmarked gateways using Vector CANoe, vTESTstudio and Vector hardware</li>
+              <li>Performed UDS-over-CAN/DoIP diagnostic validation and cross-ECU fault analysis</li>
             </ul>
           </div>
         </div>

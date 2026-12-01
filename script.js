@@ -1,7 +1,7 @@
 /* Srikant Kharat — portfolio. No dependencies. */
 
 // ---- edit this when your start date or the counter changes ----
-const CAREER_START = new Date(2022, 1, 1);   // Feb 2022 (month is 0-indexed)
+const CAREER_START = new Date(2022, 2, 1);   // Mar 2022 (month is 0-indexed)
 
 const $  = (s, r = document) => r.querySelector(s);
 const $$ = (s, r = document) => [...r.querySelectorAll(s)];
